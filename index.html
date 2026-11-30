@@ -1,0 +1,208 @@
+<!DOCTYPE html> <!-- Declares this file as an HTML5 document. -->
+<!-- Starts the HTML document and sets the page language to English. -->
+<html lang="en">
+<!-- Opens the document head, which contains page settings and linked resources. -->
+<head>
+    <!-- Sets the character encoding so text and symbols display correctly. -->
+    <meta charset="UTF-8">
+    <!-- Makes the layout responsive on mobile, tablet, and desktop screens. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Sets the browser-tab title. -->
+    <title>Start Learning - Course App</title>
+    <!-- Preconnects to Google Fonts to speed up font loading. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- Preconnects to the Google Fonts stylesheet host. -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Loads the Nunito font, which closely matches the rounded mockup typography. -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Loads Font Awesome icons used throughout the two app screens. -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Links the external stylesheet containing all layout and visual styles. -->
+    <link rel="stylesheet" href="styles.css">
+<!-- Closes the document head. -->
+</head>
+<!-- Opens the visible page content. -->
+<body>
+    <!-- Main wrapper holds both mobile-app mockup screens side by side. -->
+    <main class="mockup-stage">
+        <!-- First phone-like panel: the learning home screen. -->
+        <section class="app-screen home-screen" aria-label="Learning home screen">
+            <!-- Top bar contains the screen title and profile icon. -->
+            <header class="home-header">
+                <!-- Displays the title shown in the reference design. -->
+                <h1>Start Learning</h1>
+                <!-- Profile button with a simple user icon. -->
+                <button class="profile-button" aria-label="Profile">
+                    <!-- Font Awesome user icon. -->
+                    <i class="fa-solid fa-user"></i>
+                <!-- Closes the profile button. -->
+                </button>
+            <!-- Closes the home-screen header. -->
+            </header>
+            <!-- Main content area of the home screen. -->
+            <div class="home-content">
+                <!-- Yellow promotional banner with text, button, and student image. -->
+                <section class="promo-banner">
+                    <!-- Text content on the left side of the banner. -->
+                    <div class="promo-copy">
+                        <!-- Promotional headline split across lines to match the mockup. -->
+                        <h2>Find your<br>course &amp; study<br>at home</h2>
+                        <!-- Purple call-to-action button. -->
+                        <button class="promo-button">Let's go!</button>
+                    <!-- Closes the promotional text container. -->
+                    </div>
+                    <!-- Student-at-home image used as the banner illustration/photo. -->
+                    <img class="promo-image" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=260&amp;q=85" alt="Student studying at a desk">
+                <!-- Closes the promotional banner. -->
+                </section>
+                <!-- Heading above the four popular course tiles. -->
+                <h2 class="section-heading">Popular courses</h2>
+                <!-- Two-column grid containing the four course categories. -->
+                <section class="course-grid" aria-label="Popular courses">
+                    <!-- Graphic design course tile. -->
+                    <article class="course-card graphic-card">
+                        <!-- Palette icon for the graphic design category. -->
+                        <i class="fa-solid fa-palette course-icon"></i>
+                        <!-- Category label. -->
+                        <h3>Graphic<br>design</h3>
+                    <!-- Closes the graphic design card. -->
+                    </article>
+                    <!-- Algorithms course tile. -->
+                    <article class="course-card algorithm-card">
+                        <!-- Diagram icon for the algorithms category. -->
+                        <i class="fa-solid fa-diagram-project course-icon"></i>
+                        <!-- Category label. -->
+                        <h3>Algorithms</h3>
+                    <!-- Closes the algorithms card. -->
+                    </article>
+                    <!-- Development course tile. -->
+                    <article class="course-card development-card">
+                        <!-- Code icon for the development category. -->
+                        <i class="fa-solid fa-code course-icon"></i>
+                        <!-- Category label. -->
+                        <h3>Development</h3>
+                    <!-- Closes the development card. -->
+                    </article>
+                    <!-- Machine learning course tile. -->
+                    <article class="course-card machine-card">
+                        <!-- Robot icon for the machine-learning category. -->
+                        <i class="fa-solid fa-robot course-icon"></i>
+                        <!-- Category label. -->
+                        <h3>Machine<br>Learning</h3>
+                    <!-- Closes the machine-learning card. -->
+                    </article>
+                <!-- Closes the popular-course grid. -->
+                </section>
+            <!-- Closes the home-screen content area. -->
+            </div>
+            <!-- Bottom navigation bar with four app destinations. -->
+            <nav class="bottom-navigation" aria-label="Main navigation">
+                <!-- Active learning/home navigation item. -->
+                <a class="nav-item active" href="#" aria-label="Learning">
+                    <!-- Graduation-cap icon. -->
+                    <i class="fa-solid fa-graduation-cap"></i>
+                <!-- Closes the active navigation link. -->
+                </a>
+                <!-- Saved courses navigation item. -->
+                <a class="nav-item" href="#" aria-label="Saved">
+                    <!-- Bookmark icon. -->
+                    <i class="fa-solid fa-bookmark"></i>
+                <!-- Closes the saved navigation link. -->
+                </a>
+                <!-- Notifications navigation item. -->
+                <a class="nav-item" href="#" aria-label="Notifications">
+                    <!-- Bell icon. -->
+                    <i class="fa-solid fa-bell"></i>
+                <!-- Closes the notifications navigation link. -->
+                </a>
+                <!-- Settings navigation item. -->
+                <a class="nav-item" href="#" aria-label="Settings">
+                    <!-- Gear icon. -->
+                    <i class="fa-solid fa-gear"></i>
+                <!-- Closes the settings navigation link. -->
+                </a>
+            <!-- Closes the bottom navigation. -->
+            </nav>
+        <!-- Closes the home screen panel. -->
+        </section>
+
+        <!-- Second phone-like panel: the course-detail screen. -->
+        <section class="app-screen detail-screen" aria-label="Development course details">
+            <!-- Header row with back navigation and more-options icon. -->
+            <header class="detail-header">
+                <!-- Back navigation control. -->
+                <button class="plain-icon back-button" aria-label="Go back">
+                    <!-- Left-chevron icon. -->
+                    <i class="fa-solid fa-chevron-left"></i>
+                <!-- Closes the back button. -->
+                </button>
+                <!-- More-options control. -->
+                <button class="plain-icon more-button" aria-label="More options">
+                    <!-- Three-dot icon. -->
+                    <i class="fa-solid fa-ellipsis"></i>
+                <!-- Closes the more-options button. -->
+                </button>
+            <!-- Closes the detail header. -->
+            </header>
+            <!-- Large course image near the top of the detail screen. -->
+            <div class="detail-visual">
+                <!-- Developer-themed image from Unsplash. -->
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Person learning software development">
+            <!-- Closes the course image container. -->
+            </div>
+            <!-- Course title. -->
+            <h1 class="course-title">Developement</h1>
+            <!-- Course author line. -->
+            <p class="instructor">By Maddy Davidson</p>
+            <!-- Rating row with five stars and review count. -->
+            <div class="rating-row">
+                <!-- Five gold stars representing the course rating. -->
+                <span class="stars" aria-label="Five stars">★★★★★</span>
+                <!-- Numeric rating and number of reviews. -->
+                <span class="rating-text">5/5 (14 reviews)</span>
+            <!-- Closes the rating row. -->
+            </div>
+            <!-- Course facts: number of lessons and estimated duration. -->
+            <div class="course-facts">
+                <!-- Lessons information pill. -->
+                <div class="fact-pill">
+                    <!-- Book-stack emoji used in the reference. -->
+                    <span class="fact-emoji">📚</span>
+                    <!-- Lesson count. -->
+                    <span>15 Lessons</span>
+                <!-- Closes the lessons pill. -->
+                </div>
+                <!-- Duration information pill. -->
+                <div class="fact-pill">
+                    <!-- Alarm-clock emoji used in the reference. -->
+                    <span class="fact-emoji">⏰</span>
+                    <!-- Course duration. -->
+                    <span>15 Hours</span>
+                <!-- Closes the duration pill. -->
+                </div>
+            <!-- Closes the course facts row. -->
+            </div>
+            <!-- Description heading. -->
+            <h2 class="description-heading">Description</h2>
+            <!-- Short course description with a highlighted More link. -->
+            <p class="description-text">A development is the process of building or improving software, websites, or applications to solve problems to users... <a href="#">More</a></p>
+            <!-- Small topic tags shown under the description. -->
+            <div class="tag-row">
+                <!-- First topic tag. -->
+                <span class="tag">Development</span>
+                <!-- Second topic tag. -->
+                <span class="tag">Software</span>
+                <!-- Third topic tag. -->
+                <span class="tag">Design</span>
+            <!-- Closes the topic-tag row. -->
+            </div>
+            <!-- Main course action button fixed near the bottom of the detail screen. -->
+            <button class="start-button">Start learning</button>
+        <!-- Closes the course-detail screen. -->
+        </section>
+    <!-- Closes the two-screen mockup wrapper. -->
+    </main>
+<!-- Closes the visible page body. -->
+</body>
+<!-- Closes the HTML document. -->
+</html>
